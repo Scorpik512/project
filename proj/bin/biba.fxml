@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller">
+   <children>
+      <Button id="plus" fx:id="plus" layoutX="73.0" layoutY="131.0" mnemonicParsing="false" onAction="#click" prefHeight="48.0" prefWidth="51.0" text="+">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+      <Button id="minus" fx:id="minus" layoutX="185.0" layoutY="131.0" mnemonicParsing="false" onAction="#click" prefHeight="50.0" prefWidth="51.0" text="-">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+      <Button id="dil" fx:id="dil" layoutX="285.0" layoutY="131.0" mnemonicParsing="false" onAction="#click" prefHeight="50.0" prefWidth="51.0" text="/">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+      <Button id="dob" fx:id="dob" layoutX="381.0" layoutY="131.0" mnemonicParsing="false" onAction="#click" prefHeight="50.0" prefWidth="51.0" text="x">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+      <TextField fx:id="field1" layoutX="58.0" layoutY="36.0" prefHeight="68.0" prefWidth="98.0" />
+      <TextField fx:id="result" layoutX="73.0" layoutY="232.0" prefHeight="68.0" prefWidth="388.0" />
+      <TextField fx:id="field2" layoutX="347.0" layoutY="36.0" prefHeight="68.0" prefWidth="98.0" />
+   </children>
+</Pane>
